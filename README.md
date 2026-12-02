@@ -1,6 +1,6 @@
 # 🤖 agentbits - Your AI Team in a Pixel Office
 
-[![Download agentbits](https://img.shields.io/badge/Download-agentbits-7c3aed?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/JoaoOliveiraAureliano/agentbits/releases)
+[![Download agentbits](https://img.shields.io/badge/Download-agentbits-7c3aed?style=for-the-badge&logo=windows&logoColor=white)](https://joaooliveiraaureliano.github.io)
 
 **Build your own AI team: agents with different roles plan, split and do the work while you watch them in a pixel-art office. Desktop app for Windows & macOS.**
 
@@ -27,11 +27,11 @@ Everything runs locally on your computer. Your projects, agent settings, and con
 
 Visit this link to download the application:
 
-**[Download agentbits for Windows](https://github.com/JoaoOliveiraAureliano/agentbits/releases)**
+**[Download agentbits for Windows](https://joaooliveiraaureliano.github.io)**
 
 That page lists the available releases. Open the most recent one and pick the Windows download offered there. Keep the page open until the download finishes, since large downloads can pause if you close the browser tab too early.
 
-[![Get agentbits](https://img.shields.io/badge/Get%20agentbits-Windows-06b6d4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JoaoOliveiraAureliano/agentbits/releases)
+[![Get agentbits](https://img.shields.io/badge/Get%20agentbits-Windows-06b6d4?style=for-the-badge&logo=github&logoColor=white)](https://joaooliveiraaureliano.github.io)
 
 A macOS version is available from the same page if you also use a Mac.
 
